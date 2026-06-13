@@ -1,0 +1,464 @@
+:root{
+    --verde-principal:#1F4D3A;
+    --verde-secundario:#2F6B53;
+    --verde-claro:#E5EEE8;
+    --creme:#FAF7F2;
+    --rosa:#E9C7C0;
+    --dourado:#C6A664;
+    --texto:#333;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:var(--creme);
+    color:var(--texto);
+}
+
+.top-bar{
+    background:var(--verde-principal);
+    color:white;
+    text-align:center;
+    padding:10px;
+    font-size:14px;
+}
+
+.custom-navbar{
+    background:white;
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+.navbar-nav .nav-link{
+    color:var(--verde-principal)!important;
+    font-weight:500;
+}
+
+.navbar-nav .nav-link:hover{
+    color:var(--dourado)!important;
+}
+
+.hero{
+    padding:80px 0;
+}
+
+.hero h1{
+    font-family:'Playfair Display',serif;
+    font-size:3.2rem;
+    color:var(--verde-principal);
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.1rem;
+    margin-bottom:30px;
+}
+
+.hero-img{
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.btn-catalogo{
+    background:var(--verde-principal);
+    color:white;
+    padding:12px 25px;
+    border-radius:30px;
+    margin-right:10px;
+}
+
+.btn-catalogo:hover{
+    background:var(--verde-secundario);
+    color:white;
+}
+
+.btn-whatsapp{
+    border:2px solid var(--verde-principal);
+    color:var(--verde-principal);
+    padding:12px 25px;
+    border-radius:30px;
+}
+
+.btn-whatsapp:hover{
+    background:var(--verde-principal);
+    color:white;
+}
+
+#produtos h2{
+    font-family:'Playfair Display',serif;
+    color:var(--verde-principal);
+    margin-bottom:40px;
+}
+
+.produto-card{
+    border:none;
+    border-radius:15px;
+    overflow:hidden;
+    transition:.3s;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.produto-card:hover{
+    transform:translateY(-8px);
+}
+
+.produto-card img{
+    height:250px;
+    object-fit:cover;
+}
+
+.produto-card h5{
+    color:var(--verde-principal);
+    font-weight:600;
+}
+
+.footer{
+    background:var(--verde-principal);
+    color:white;
+    padding:30px;
+    margin-top:60px;
+}
+
+@media(max-width:768px){
+
+.hero{
+    text-align:center;
+}
+
+.hero h1{
+    font-size:2.2rem;
+}
+
+.hero img{
+    margin-top:30px;
+}
+
+}
+/* OCASIÕES */
+
+.ocasioes{
+    background:white;
+}
+
+.ocasioes h2{
+    color:var(--verde-principal);
+    font-family:'Playfair Display',serif;
+    margin-bottom:30px;
+}
+
+.ocasioes .col-md-2{
+    background:var(--verde-claro);
+    padding:20px;
+    border-radius:15px;
+    font-weight:600;
+    margin-bottom:15px;
+    transition:.3s;
+}
+
+.ocasioes .col-md-2:hover{
+    transform:translateY(-5px);
+    background:var(--verde-principal);
+    color:white;
+}
+
+
+/* DIFERENCIAIS */
+
+.diferenciais{
+    background:var(--verde-claro);
+}
+
+.diferenciais h2{
+    color:var(--verde-principal);
+    font-family:'Playfair Display',serif;
+}
+
+.diferenciais .col-md-3{
+    padding:20px;
+}
+
+.diferenciais h4{
+    font-size:3rem;
+}
+
+
+/* LINGUAGEM DAS FLORES */
+
+.linguagem-flores{
+    background:white;
+}
+
+.linguagem-flores h2{
+    color:var(--verde-principal);
+    font-family:'Playfair Display',serif;
+    margin-bottom:20px;
+}
+
+.linguagem-flores p{
+    max-width:800px;
+    margin:auto;
+    font-size:1.1rem;
+    line-height:1.8;
+}
+
+
+/* DEPOIMENTOS */
+
+.depoimentos{
+    background:var(--verde-claro);
+}
+
+.depoimentos h2{
+    color:var(--verde-principal);
+    font-family:'Playfair Display',serif;
+}
+
+.depoimentos .col-md-4{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+
+/* CONTATO */
+
+.contato{
+    background:white;
+}
+
+.contato h2{
+    color:var(--verde-principal);
+    font-family:'Playfair Display',serif;
+}
+
+.contato form{
+    max-width:700px;
+    margin:auto;
+}
+
+.contato .form-control{
+    border-radius:12px;
+    padding:12px;
+}
+
+.contato textarea{
+    resize:none;
+}
+.preco{
+    font-size:1.3rem;
+    font-weight:700;
+    color:var(--verde-principal);
+}
+.mais-vendido{
+    position:absolute;
+    top:15px;
+    left:15px;
+
+    background:#C6A664;
+
+    color:white;
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    font-size:.8rem;
+
+    font-weight:600;
+
+    z-index:10;
+}
+.hero-img{
+    max-width:100%;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+.whatsapp-nav{
+
+    width:28px;
+
+    height:28px;
+
+    transition:.3s;
+}
+
+.whatsapp-nav:hover{
+
+    transform:scale(1.15);
+}
+.hero-img{
+    max-width: 90%;
+}
+.icone-nav i{
+
+    font-size: 1.7rem;
+
+    color: #295846;
+
+    transition: .3s;
+}
+
+.icone-nav i:hover{
+
+    color: #295846;
+
+    transform: scale(1.1);
+}
+
+.contador-carrinho{
+
+    position:absolute;
+
+    top:0;
+
+    right:-8px;
+
+    width:18px;
+
+    height:18px;
+
+    border-radius:50%;
+
+    background:#8B1E14;
+
+    color:white;
+
+    font-size:.7rem;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-weight:bold;
+}
+.icone-nav{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.icone-nav .nav-link{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:0 10px;
+}
+.card img{
+
+    width: 100%;
+
+    height: 280px;
+
+    object-fit: contain;
+
+    display: block;
+
+    margin: 0 auto;
+}
+.card{
+
+    height: 100%;
+}
+
+.card-body{
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: space-between;
+}
+.chat-popup-btn{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    width:60px;
+    height:60px;
+    background:#295846;
+    color:white;
+    border:none;
+    border-radius:50%;
+    font-size:28px;
+    cursor:pointer;
+    z-index:1000;
+}
+
+.chat-container{
+    position:fixed;
+    bottom:90px;
+    right:20px;
+    width:350px;
+    height:350px;
+    background:white;
+    border-radius:12px;
+    box-shadow:0 8px 24px rgba(0,0,0,.2);
+    display:flex;
+    flex-direction:column;
+    overflow:hidden;
+
+    opacity:0;
+    transform:translateY(20px);
+    pointer-events:none;
+    transition:.3s;
+}
+
+.chat-container.open{
+    opacity:1;
+    transform:translateY(0);
+    pointer-events:auto;
+}
+
+.chat-header{
+    background:#295846;
+    color:white;
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.chat-box{
+    flex:1;
+    padding:15px;
+    overflow-y:auto;
+}
+
+.message{
+    padding:10px 14px;
+    border-radius:18px;
+    margin-bottom:10px;
+}
+
+.bot-message{
+    background:#f2f2f2;
+}
+
+.user-message{
+    background:#295846;
+    color:white;
+    margin-left:auto;
+}
+
+.chat-input-area{
+    display:flex;
+    padding:10px;
+}
+
+#userInput{
+    flex:1;
+    padding:10px;
+}
+
+#sendBtn{
+    background:#295846;
+    color:white;
+    border:none;
+    padding:0 15px;
+}
